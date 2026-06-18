@@ -1,0 +1,359 @@
+2026-06-08 12:38:57 [main] INFO  SauceDemo.SauceDemo - Extent Report initialized
+2026-06-08 12:39:02 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-08 12:39:02 [main] INFO  SauceDemo.SauceDemo - Test Started
+2026-06-08 12:39:07 [main] INFO  SauceDemo.SauceDemo - Opening URL
+2026-06-08 12:39:07 [main] INFO  SauceDemo.SauceDemo - Credentials Entered...
+2026-06-08 12:39:07 [main] INFO  SauceDemo.SauceDemo - Login Successfully
+2026-06-08 12:39:08 [main] INFO  SauceDemo.SauceDemo - Side navbar clicked...
+2026-06-08 12:39:08 [main] INFO  SauceDemo.SauceDemo - Logout Button Clicked...
+2026-06-08 12:39:10 [main] INFO  SauceDemo.SauceDemo - Browser closed
+2026-06-08 12:39:11 [main] INFO  SauceDemo.SauceDemo - Report flushed
+2026-06-08 12:51:04 [main] INFO  SauceDemo.SauceDemo - Extent Report initialized
+2026-06-08 12:51:08 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-08 12:51:08 [main] INFO  SauceDemo.SauceDemo - Test Started
+2026-06-08 12:51:13 [main] INFO  SauceDemo.SauceDemo - Opening URL
+2026-06-08 12:51:14 [main] INFO  SauceDemo.SauceDemo - Credentials Entered...
+2026-06-08 12:51:14 [main] INFO  SauceDemo.SauceDemo - Login Successfully
+2026-06-08 12:51:14 [main] INFO  SauceDemo.SauceDemo - Side navbar clicked...
+2026-06-08 12:51:14 [main] ERROR SauceDemo.SauceDemo - Test Failed
+2026-06-08 12:51:17 [main] INFO  SauceDemo.SauceDemo - Browser closed
+2026-06-08 12:51:17 [main] INFO  SauceDemo.SauceDemo - Report flushed
+2026-06-08 12:54:55 [main] INFO  SauceDemo.SauceDemo - Extent Report initialized
+2026-06-08 12:55:14 [main] INFO  SauceDemo.SauceDemo - Extent Report initialized
+2026-06-08 12:55:18 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-08 12:55:18 [main] INFO  SauceDemo.SauceDemo - Test Started
+2026-06-08 12:55:22 [main] INFO  SauceDemo.SauceDemo - Opening URL
+2026-06-08 12:55:22 [main] INFO  SauceDemo.SauceDemo - Credentials Entered...
+2026-06-08 12:55:23 [main] INFO  SauceDemo.SauceDemo - Login Successfully
+2026-06-08 12:55:23 [main] INFO  SauceDemo.SauceDemo - Side navbar clicked...
+2026-06-08 12:55:24 [main] INFO  SauceDemo.SauceDemo - Logout Button Clicked
+2026-06-08 12:55:27 [main] INFO  SauceDemo.SauceDemo - Browser closed
+2026-06-08 12:55:27 [main] INFO  SauceDemo.SauceDemo - Report flushed
+2026-06-08 14:29:30 [main] INFO  SauceDemo.SauceDemo - Extent Report initialized
+2026-06-08 14:29:38 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-08 14:29:38 [main] INFO  SauceDemo.SauceDemo - Test Started
+2026-06-08 14:29:42 [main] INFO  SauceDemo.SauceDemo - Opening URL
+2026-06-08 14:29:42 [main] INFO  SauceDemo.SauceDemo - Credentials Entered...
+2026-06-08 14:29:43 [main] INFO  SauceDemo.SauceDemo - Login Successfully
+2026-06-08 14:29:53 [main] ERROR SauceDemo.SauceDemo - Test Failed
+2026-06-08 14:29:56 [main] INFO  SauceDemo.SauceDemo - Browser closed
+2026-06-08 14:29:56 [main] INFO  SauceDemo.SauceDemo - Report flushed
+2026-06-08 14:34:33 [main] INFO  SauceDemo.SauceDemo - Extent Report initialized
+2026-06-08 14:34:37 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-08 14:34:37 [main] INFO  SauceDemo.SauceDemo - Test Started
+2026-06-08 14:34:43 [main] INFO  SauceDemo.SauceDemo - Opening URL
+2026-06-08 14:34:43 [main] INFO  SauceDemo.SauceDemo - Credentials Entered...
+2026-06-08 14:34:44 [main] INFO  SauceDemo.SauceDemo - Login Successfully
+2026-06-08 14:34:54 [main] ERROR SauceDemo.SauceDemo - Test Failed
+2026-06-08 14:34:57 [main] INFO  SauceDemo.SauceDemo - Browser closed
+2026-06-08 14:34:58 [main] INFO  SauceDemo.SauceDemo - Report flushed
+2026-06-08 14:35:54 [main] INFO  SauceDemo.SauceDemo - Extent Report initialized
+2026-06-08 14:35:58 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-08 14:35:58 [main] INFO  SauceDemo.SauceDemo - Test Started
+2026-06-08 14:36:03 [main] INFO  SauceDemo.SauceDemo - Opening URL
+2026-06-08 14:36:03 [main] INFO  SauceDemo.SauceDemo - Credentials Entered...
+2026-06-08 14:36:03 [main] INFO  SauceDemo.SauceDemo - Login Successfully
+2026-06-08 14:36:13 [main] ERROR SauceDemo.SauceDemo - Test Failed
+2026-06-08 14:36:16 [main] INFO  SauceDemo.SauceDemo - Browser closed
+2026-06-08 14:36:16 [main] INFO  SauceDemo.SauceDemo - Report flushed
+2026-06-08 14:39:27 [main] INFO  SauceDemo.SauceDemo - Extent Report initialized
+2026-06-08 14:39:31 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-08 14:39:31 [main] INFO  SauceDemo.SauceDemo - Test Started
+2026-06-08 14:39:37 [main] INFO  SauceDemo.SauceDemo - Opening URL
+2026-06-08 14:39:37 [main] INFO  SauceDemo.SauceDemo - Credentials Entered...
+2026-06-08 14:39:37 [main] INFO  SauceDemo.SauceDemo - Login Successfully
+2026-06-08 14:39:37 [main] INFO  SauceDemo.SauceDemo - Adding items in Add To Cart by using Add to cart button
+2026-06-08 14:39:38 [main] INFO  SauceDemo.SauceDemo - Side navbar clicked...
+2026-06-08 14:39:39 [main] INFO  SauceDemo.SauceDemo - Logout Button Clicked
+2026-06-08 14:39:41 [main] INFO  SauceDemo.SauceDemo - Browser closed
+2026-06-08 14:39:42 [main] INFO  SauceDemo.SauceDemo - Report flushed
+2026-06-08 14:49:22 [main] INFO  SauceDemo.SauceDemo - Extent Report initialized
+2026-06-08 14:49:24 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-08 14:49:24 [main] INFO  SauceDemo.SauceDemo - Test Started
+2026-06-08 14:49:27 [main] INFO  SauceDemo.SauceDemo - Opening URL
+2026-06-08 14:49:27 [main] INFO  SauceDemo.SauceDemo - Credentials Entered...
+2026-06-08 14:49:27 [main] INFO  SauceDemo.SauceDemo - Login Successfully
+2026-06-08 14:49:28 [main] INFO  SauceDemo.SauceDemo - Adding items in Add To Cart by using Add to cart button
+2026-06-08 14:49:28 [main] INFO  SauceDemo.SauceDemo - Side navbar clicked...
+2026-06-08 14:49:29 [main] INFO  SauceDemo.SauceDemo - Logout Button Clicked
+2026-06-08 14:49:32 [main] INFO  SauceDemo.SauceDemo - Browser closed
+2026-06-08 14:49:32 [main] INFO  SauceDemo.SauceDemo - Report flushed
+2026-06-08 15:10:12 [main] INFO  SauceDemo.SauceDemo - Extent Report initialized
+2026-06-08 15:10:17 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-08 15:10:17 [main] INFO  SauceDemo.SauceDemo - Test Started
+2026-06-08 15:10:22 [main] INFO  SauceDemo.SauceDemo - Opening URL
+2026-06-08 15:10:22 [main] INFO  SauceDemo.SauceDemo - Credentials Entered...
+2026-06-08 15:10:22 [main] INFO  SauceDemo.SauceDemo - Login Successfully
+2026-06-08 15:10:22 [main] INFO  SauceDemo.SauceDemo - Adding items in Add To Cart by using Add to cart button
+2026-06-08 15:10:32 [main] ERROR SauceDemo.SauceDemo - Test Failed
+2026-06-08 15:10:36 [main] INFO  SauceDemo.SauceDemo - Browser closed
+2026-06-08 15:10:36 [main] INFO  SauceDemo.SauceDemo - Report flushed
+2026-06-08 15:16:18 [main] INFO  SauceDemo.SauceDemo - Extent Report initialized
+2026-06-08 15:16:23 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-08 15:16:23 [main] INFO  SauceDemo.SauceDemo - Test Started
+2026-06-08 15:16:27 [main] INFO  SauceDemo.SauceDemo - Opening URL
+2026-06-08 15:16:27 [main] INFO  SauceDemo.SauceDemo - Credentials Entered...
+2026-06-08 15:16:27 [main] INFO  SauceDemo.SauceDemo - Login Successfully
+2026-06-08 15:16:27 [main] INFO  SauceDemo.SauceDemo - Adding items in Add To Cart by using Add to cart button
+2026-06-08 15:16:37 [main] ERROR SauceDemo.SauceDemo - Test Failed
+2026-06-08 15:16:40 [main] INFO  SauceDemo.SauceDemo - Browser closed
+2026-06-08 15:16:41 [main] INFO  SauceDemo.SauceDemo - Report flushed
+2026-06-08 15:19:11 [main] INFO  SauceDemo.SauceDemo - Extent Report initialized
+2026-06-08 15:19:15 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-08 15:19:15 [main] INFO  SauceDemo.SauceDemo - Test Started
+2026-06-08 15:19:20 [main] INFO  SauceDemo.SauceDemo - Opening URL
+2026-06-08 15:19:20 [main] INFO  SauceDemo.SauceDemo - Credentials Entered...
+2026-06-08 15:19:20 [main] INFO  SauceDemo.SauceDemo - Login Successfully
+2026-06-08 15:19:21 [main] INFO  SauceDemo.SauceDemo - Adding items in Add To Cart by using Add to cart button
+2026-06-08 15:19:21 [main] INFO  SauceDemo.SauceDemo - Getting the Add to cart page
+2026-06-08 15:19:21 [main] INFO  SauceDemo.SauceDemo - Side navbar clicked...
+2026-06-08 15:19:22 [main] INFO  SauceDemo.SauceDemo - Logout Button Clicked
+2026-06-08 15:19:25 [main] INFO  SauceDemo.SauceDemo - Browser closed
+2026-06-08 15:19:26 [main] INFO  SauceDemo.SauceDemo - Report flushed
+2026-06-08 15:53:33 [main] INFO  SauceDemo.SauceDemo - Extent Report initialized
+2026-06-08 15:53:37 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-08 15:53:38 [main] INFO  SauceDemo.SauceDemo - Test Started
+2026-06-08 15:53:43 [main] INFO  SauceDemo.SauceDemo - Opening URL
+2026-06-08 15:53:43 [main] INFO  SauceDemo.SauceDemo - Credentials Entered...
+2026-06-08 15:53:43 [main] INFO  SauceDemo.SauceDemo - Login Successfully
+2026-06-08 15:53:44 [main] INFO  SauceDemo.SauceDemo - Adding items in Add To Cart by using Add to cart button
+2026-06-08 15:53:44 [main] INFO  SauceDemo.SauceDemo - Clicking Shopping Cart button and entering the Shopping cart section
+2026-06-08 15:53:44 [main] INFO  SauceDemo.SauceDemo - Side navbar clicked...
+2026-06-08 15:54:20 [main] INFO  SauceDemo.SauceDemo - Hovering and clicking the About section
+2026-06-08 15:54:22 [main] INFO  SauceDemo.SauceDemo - Scrollable from Top to bottom in About Section
+2026-06-08 15:54:22 [main] ERROR SauceDemo.SauceDemo - Test Failed
+2026-06-08 15:54:25 [main] INFO  SauceDemo.SauceDemo - Browser closed
+2026-06-08 15:54:25 [main] INFO  SauceDemo.SauceDemo - Report flushed
+2026-06-08 16:11:16 [main] INFO  SauceDemo.SauceDemo - Extent Report initialized
+2026-06-08 16:11:21 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-08 16:11:21 [main] INFO  SauceDemo.SauceDemo - Test Started
+2026-06-08 16:11:25 [main] INFO  SauceDemo.SauceDemo - Opening URL
+2026-06-08 16:11:25 [main] INFO  SauceDemo.SauceDemo - Credentials Entered...
+2026-06-08 16:11:26 [main] INFO  SauceDemo.SauceDemo - Login Successfully
+2026-06-08 16:11:26 [main] INFO  SauceDemo.SauceDemo - Adding items in Add To Cart by using Add to cart button
+2026-06-08 16:11:26 [main] INFO  SauceDemo.SauceDemo - Clicking Shopping Cart button and entering the Shopping cart section
+2026-06-08 16:11:26 [main] INFO  SauceDemo.SauceDemo - Side navbar clicked...
+2026-06-08 16:12:09 [main] INFO  SauceDemo.SauceDemo - Hovering and clicking the About section
+2026-06-08 16:12:11 [main] INFO  SauceDemo.SauceDemo - Scrollable from Top to bottom in About Section
+2026-06-08 16:12:11 [main] ERROR SauceDemo.SauceDemo - Test Failed
+2026-06-08 16:12:14 [main] INFO  SauceDemo.SauceDemo - Browser closed
+2026-06-08 16:12:14 [main] INFO  SauceDemo.SauceDemo - Report flushed
+2026-06-08 16:23:47 [main] INFO  SauceDemo.SauceDemo - Extent Report initialized
+2026-06-08 16:23:52 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-08 16:23:52 [main] INFO  SauceDemo.SauceDemo - Test Started
+2026-06-08 16:23:57 [main] INFO  SauceDemo.SauceDemo - Opening URL
+2026-06-08 16:23:57 [main] INFO  SauceDemo.SauceDemo - Credentials Entered...
+2026-06-08 16:23:57 [main] INFO  SauceDemo.SauceDemo - Login Successfully
+2026-06-08 16:23:57 [main] INFO  SauceDemo.SauceDemo - Adding items in Add To Cart by using Add to cart button
+2026-06-08 16:23:57 [main] INFO  SauceDemo.SauceDemo - Clicking Shopping Cart button and entering the Shopping cart section
+2026-06-08 16:23:58 [main] INFO  SauceDemo.SauceDemo - Side navbar clicked...
+2026-06-08 16:24:00 [main] INFO  SauceDemo.SauceDemo - Scrollable from Top to bottom in About Section
+2026-06-08 16:24:01 [main] ERROR SauceDemo.SauceDemo - Test Failed
+2026-06-08 16:24:03 [main] INFO  SauceDemo.SauceDemo - Browser closed
+2026-06-08 16:24:04 [main] INFO  SauceDemo.SauceDemo - Report flushed
+2026-06-08 16:30:56 [main] INFO  SauceDemo.SauceDemo - Extent Report initialized
+2026-06-08 16:32:49 [main] INFO  SauceDemo.SauceDemo - Extent Report initialized
+2026-06-08 16:37:26 [main] INFO  SauceDemo.SauceDemo - Extent Report initialized
+2026-06-08 16:37:30 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-08 16:37:30 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-08 16:37:30 [main] INFO  SauceDemo.SauceDemo - Test Started
+2026-06-08 16:37:36 [main] INFO  SauceDemo.SauceDemo - Opening URL
+2026-06-08 16:37:36 [main] ERROR SauceDemo.SauceDemo - Test Failed
+2026-06-08 16:37:39 [main] INFO  SauceDemo.SauceDemo - Browser closed
+2026-06-08 16:37:40 [main] INFO  SauceDemo.SauceDemo - Report flushed
+2026-06-08 16:41:31 [main] INFO  SauceDemo.SauceDemo - Extent Report initialized
+2026-06-08 16:46:39 [main] INFO  SauceDemo.SauceDemo - Extent Report initialized
+2026-06-08 16:46:44 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-08 16:46:44 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-08 16:46:44 [main] INFO  SauceDemo.SauceDemo - Test Started
+2026-06-08 16:47:34 [main] INFO  SauceDemo.SauceDemo - Opening URL
+2026-06-08 16:47:34 [main] ERROR SauceDemo.SauceDemo - Test Failed
+2026-06-08 16:47:38 [main] INFO  SauceDemo.SauceDemo - Browser closed
+2026-06-08 16:47:38 [main] INFO  SauceDemo.SauceDemo - Report flushed
+2026-06-08 17:00:28 [main] INFO  SauceDemo.SauceDemo - Extent Report initialized
+2026-06-08 17:00:33 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-08 17:00:33 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-08 17:00:33 [main] INFO  SauceDemo.SauceDemo - Test Started
+2026-06-08 17:00:46 [main] INFO  SauceDemo.SauceDemo - Opening URL
+2026-06-08 17:00:46 [main] ERROR SauceDemo.SauceDemo - Test Failed
+2026-06-08 17:01:56 [main] INFO  SauceDemo.SauceDemo - Extent Report initialized
+2026-06-08 17:01:59 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-08 17:01:59 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-08 17:01:59 [main] INFO  SauceDemo.SauceDemo - Test Started
+2026-06-08 17:02:25 [main] INFO  SauceDemo.SauceDemo - Opening URL
+2026-06-08 17:02:25 [main] ERROR SauceDemo.SauceDemo - Test Failed
+2026-06-08 17:05:49 [main] INFO  SauceDemo.SauceDemo - Extent Report initialized
+2026-06-08 17:05:53 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-08 17:05:53 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-08 17:05:53 [main] INFO  SauceDemo.SauceDemo - Test Started
+2026-06-08 17:05:59 [main] INFO  SauceDemo.SauceDemo - Opening URL
+2026-06-08 17:05:59 [main] ERROR SauceDemo.SauceDemo - Test Failed
+2026-06-08 17:06:03 [main] INFO  SauceDemo.SauceDemo - Browser closed
+2026-06-08 17:06:03 [main] INFO  SauceDemo.SauceDemo - Report flushed
+2026-06-08 17:16:10 [main] INFO  SauceDemo.SauceDemo - Extent Report initialized
+2026-06-08 17:16:12 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-08 17:16:12 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-08 17:16:12 [main] INFO  SauceDemo.SauceDemo - Test Started
+2026-06-08 17:16:19 [main] INFO  SauceDemo.SauceDemo - Opening URL
+2026-06-08 17:16:19 [main] INFO  SauceDemo.SauceDemo - Credentials Entered...
+2026-06-08 17:16:19 [main] INFO  SauceDemo.SauceDemo - Login Successfully
+2026-06-08 17:16:19 [main] INFO  SauceDemo.SauceDemo - Adding items in Add To Cart by using Add to cart button
+2026-06-08 17:16:19 [main] INFO  SauceDemo.SauceDemo - Clicking Shopping Cart button and entering the Shopping cart section
+2026-06-08 17:16:20 [main] INFO  SauceDemo.SauceDemo - Side navbar clicked...
+2026-06-08 17:16:21 [main] ERROR SauceDemo.SauceDemo - Test Failed
+2026-06-08 17:16:23 [main] INFO  SauceDemo.SauceDemo - Browser closed
+2026-06-08 17:16:24 [main] INFO  SauceDemo.SauceDemo - Report flushed
+2026-06-08 17:17:08 [main] INFO  SauceDemo.SauceDemo - Extent Report initialized
+2026-06-08 17:17:12 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-08 17:17:12 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-08 17:17:12 [main] INFO  SauceDemo.SauceDemo - Test Started
+2026-06-08 17:17:18 [main] INFO  SauceDemo.SauceDemo - Opening URL
+2026-06-08 17:17:18 [main] INFO  SauceDemo.SauceDemo - Credentials Entered...
+2026-06-08 17:17:18 [main] INFO  SauceDemo.SauceDemo - Login Successfully
+2026-06-08 17:17:18 [main] INFO  SauceDemo.SauceDemo - Adding items in Add To Cart by using Add to cart button
+2026-06-08 17:17:19 [main] INFO  SauceDemo.SauceDemo - Clicking Shopping Cart button and entering the Shopping cart section
+2026-06-08 17:17:19 [main] INFO  SauceDemo.SauceDemo - Side navbar clicked...
+2026-06-08 17:17:20 [main] INFO  SauceDemo.SauceDemo - Logout Button Clicked
+2026-06-08 17:17:22 [main] INFO  SauceDemo.SauceDemo - Browser closed
+2026-06-08 17:17:23 [main] INFO  SauceDemo.SauceDemo - Report flushed
+2026-06-08 19:10:52 [main] INFO  SauceDemo.SauceDemo - Extent Report initialized
+2026-06-08 19:10:57 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-08 19:10:57 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-08 19:10:57 [main] INFO  SauceDemo.SauceDemo - Test Started
+2026-06-08 19:10:58 [main] INFO  SauceDemo.SauceDemo - Opening URL
+2026-06-08 19:10:59 [main] INFO  SauceDemo.SauceDemo - Credentials Entered...
+2026-06-08 19:10:59 [main] INFO  SauceDemo.SauceDemo - Login Successfully
+2026-06-08 19:11:00 [main] INFO  SauceDemo.SauceDemo - Adding items in Add To Cart by using Add to cart button
+2026-06-08 19:11:00 [main] INFO  SauceDemo.SauceDemo - Clicking Shopping Cart button and entering the Shopping cart section
+2026-06-08 19:11:00 [main] INFO  SauceDemo.SauceDemo - Clicking Checkout button
+2026-06-08 19:11:01 [main] INFO  SauceDemo.SauceDemo - Side navbar clicked...
+2026-06-08 19:11:02 [main] INFO  SauceDemo.SauceDemo - Logout Button Clicked
+2026-06-08 19:11:05 [main] INFO  SauceDemo.SauceDemo - Browser closed
+2026-06-08 19:11:05 [main] INFO  SauceDemo.SauceDemo - Report flushed
+2026-06-09 09:11:36 [main] INFO  SauceDemo.SauceDemo - Extent Report initialized
+2026-06-09 09:11:44 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-09 09:11:44 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-09 09:11:44 [main] INFO  SauceDemo.SauceDemo - Test Started
+2026-06-09 09:11:45 [main] INFO  SauceDemo.SauceDemo - Opening URL
+2026-06-09 09:11:46 [main] INFO  SauceDemo.SauceDemo - Credentials Entered...
+2026-06-09 09:11:47 [main] INFO  SauceDemo.SauceDemo - Login Successfully
+2026-06-09 09:11:47 [main] INFO  SauceDemo.SauceDemo - Adding items in Add To Cart by using Add to cart button
+2026-06-09 09:11:48 [main] INFO  SauceDemo.SauceDemo - Clicking Shopping Cart button and entering the Shopping cart section
+2026-06-09 09:11:48 [main] INFO  SauceDemo.SauceDemo - Clicking Checkout button
+2026-06-09 09:11:49 [main] INFO  SauceDemo.SauceDemo - Side navbar clicked...
+2026-06-09 09:11:50 [main] INFO  SauceDemo.SauceDemo - Logout Button Clicked
+2026-06-09 09:11:54 [main] INFO  SauceDemo.SauceDemo - Browser closed
+2026-06-09 09:11:55 [main] INFO  SauceDemo.SauceDemo - Report flushed
+2026-06-09 15:11:21 [main] INFO  SauceDemo.SauceDemo - Extent Report initialized
+2026-06-09 15:11:26 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-09 15:11:26 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-09 15:11:26 [main] INFO  SauceDemo.SauceDemo - Test Started
+2026-06-09 15:11:28 [main] INFO  SauceDemo.SauceDemo - Opening URL
+2026-06-09 15:11:28 [main] INFO  SauceDemo.SauceDemo - Credentials Entered...
+2026-06-09 15:11:28 [main] INFO  SauceDemo.SauceDemo - Login Successfully
+2026-06-09 15:11:29 [main] INFO  SauceDemo.SauceDemo - Adding items in Add To Cart by using Add to cart button
+2026-06-09 15:11:29 [main] INFO  SauceDemo.SauceDemo - Clicking Shopping Cart button and entering the Shopping cart section
+2026-06-09 15:11:30 [main] INFO  SauceDemo.SauceDemo - Clicking Checkout button
+2026-06-09 15:11:30 [main] INFO  SauceDemo.SauceDemo - Side navbar clicked...
+2026-06-09 15:11:31 [main] INFO  SauceDemo.SauceDemo - Logout Button Clicked
+2026-06-09 15:11:34 [main] INFO  SauceDemo.SauceDemo - Browser closed
+2026-06-09 15:11:35 [main] INFO  SauceDemo.SauceDemo - Report flushed
+2026-06-09 15:22:41 [main] INFO  SauceDemo.SauceDemo - Extent Report initialized
+2026-06-09 15:22:47 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-09 15:22:47 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-09 15:22:47 [main] INFO  SauceDemo.SauceDemo - Test Started
+2026-06-09 15:22:49 [main] INFO  SauceDemo.SauceDemo - Opening URL
+2026-06-09 15:22:49 [main] INFO  SauceDemo.SauceDemo - Credentials Entered...
+2026-06-09 15:22:49 [main] INFO  SauceDemo.SauceDemo - Login Successfully
+2026-06-09 15:22:50 [main] INFO  SauceDemo.SauceDemo - Adding items in Add To Cart by using Add to cart button
+2026-06-09 15:22:50 [main] INFO  SauceDemo.SauceDemo - Clicking Shopping Cart button and entering the Shopping cart section
+2026-06-09 15:22:51 [main] INFO  SauceDemo.SauceDemo - Clicking Checkout button
+2026-06-09 15:22:51 [main] INFO  SauceDemo.SauceDemo - Side navbar clicked...
+2026-06-09 15:22:53 [main] INFO  SauceDemo.SauceDemo - Logout Button Clicked
+2026-06-09 15:22:56 [main] INFO  SauceDemo.SauceDemo - Browser closed
+2026-06-09 15:22:57 [main] INFO  SauceDemo.SauceDemo - Report flushed
+2026-06-09 15:35:42 [main] INFO  SauceDemo.SauceDemo - Extent Report initialized
+2026-06-09 15:35:48 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-09 15:35:48 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-09 15:35:48 [main] INFO  SauceDemo.SauceDemo - Test Started
+2026-06-09 15:35:50 [main] INFO  SauceDemo.SauceDemo - Opening URL
+2026-06-09 15:35:50 [main] INFO  SauceDemo.SauceDemo - Credentials Entered...
+2026-06-09 15:35:51 [main] INFO  SauceDemo.SauceDemo - Login Successfully
+2026-06-09 15:35:51 [main] INFO  SauceDemo.SauceDemo - Adding items in Add To Cart by using Add to cart button
+2026-06-09 15:35:52 [main] INFO  SauceDemo.SauceDemo - Clicking Shopping Cart button and entering the Shopping cart section
+2026-06-09 15:35:52 [main] INFO  SauceDemo.SauceDemo - Clicking Checkout button
+2026-06-09 15:35:56 [main] ERROR SauceDemo.SauceDemo - Test Failed
+2026-06-09 15:37:38 [main] INFO  SauceDemo.SauceDemo - Extent Report initialized
+2026-06-09 15:37:43 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-09 15:37:43 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-09 15:37:43 [main] INFO  SauceDemo.SauceDemo - Test Started
+2026-06-09 15:37:45 [main] INFO  SauceDemo.SauceDemo - Opening URL
+2026-06-09 15:37:45 [main] INFO  SauceDemo.SauceDemo - Credentials Entered...
+2026-06-09 15:37:45 [main] INFO  SauceDemo.SauceDemo - Login Successfully
+2026-06-09 15:37:46 [main] INFO  SauceDemo.SauceDemo - Adding items in Add To Cart by using Add to cart button
+2026-06-09 15:37:46 [main] INFO  SauceDemo.SauceDemo - Clicking Shopping Cart button and entering the Shopping cart section
+2026-06-09 15:37:47 [main] INFO  SauceDemo.SauceDemo - Clicking Checkout button
+2026-06-09 15:37:47 [main] ERROR SauceDemo.SauceDemo - Test Failed
+2026-06-09 15:37:50 [main] INFO  SauceDemo.SauceDemo - Browser closed
+2026-06-09 15:37:50 [main] INFO  SauceDemo.SauceDemo - Report flushed
+2026-06-09 15:41:18 [main] INFO  SauceDemo.SauceDemo - Extent Report initialized
+2026-06-09 15:41:22 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-09 15:41:22 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-09 15:41:22 [main] INFO  SauceDemo.SauceDemo - Test Started
+2026-06-09 15:41:24 [main] INFO  SauceDemo.SauceDemo - Opening URL
+2026-06-09 15:41:24 [main] INFO  SauceDemo.SauceDemo - Credentials Entered...
+2026-06-09 15:41:24 [main] INFO  SauceDemo.SauceDemo - Login Successfully
+2026-06-09 15:41:25 [main] INFO  SauceDemo.SauceDemo - Adding items in Add To Cart by using Add to cart button
+2026-06-09 15:41:25 [main] INFO  SauceDemo.SauceDemo - Clicking Shopping Cart button and entering the Shopping cart section
+2026-06-09 15:41:26 [main] INFO  SauceDemo.SauceDemo - Clicking Checkout button
+2026-06-09 15:41:26 [main] ERROR SauceDemo.SauceDemo - Test Failed
+2026-06-09 15:41:29 [main] INFO  SauceDemo.SauceDemo - Browser closed
+2026-06-09 15:41:29 [main] INFO  SauceDemo.SauceDemo - Report flushed
+2026-06-09 15:50:18 [main] INFO  SauceDemo.SauceDemo - Extent Report initialized
+2026-06-09 15:50:27 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-09 15:50:27 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-09 15:50:27 [main] INFO  SauceDemo.SauceDemo - Test Started
+2026-06-09 15:50:30 [main] INFO  SauceDemo.SauceDemo - Opening URL
+2026-06-09 15:50:31 [main] INFO  SauceDemo.SauceDemo - Credentials Entered...
+2026-06-09 15:50:31 [main] INFO  SauceDemo.SauceDemo - Login Successfully
+2026-06-09 15:50:32 [main] INFO  SauceDemo.SauceDemo - Adding items in Add To Cart by using Add to cart button
+2026-06-09 15:50:33 [main] INFO  SauceDemo.SauceDemo - Clicking Shopping Cart button and entering the Shopping cart section
+2026-06-09 15:50:33 [main] INFO  SauceDemo.SauceDemo - Clicking Checkout button
+2026-06-09 15:50:34 [main] ERROR SauceDemo.SauceDemo - Test Failed
+2026-06-09 15:50:38 [main] INFO  SauceDemo.SauceDemo - Browser closed
+2026-06-09 15:50:40 [main] INFO  SauceDemo.SauceDemo - Report flushed
+2026-06-09 15:55:10 [main] INFO  SauceDemo.SauceDemo - Extent Report initialized
+2026-06-09 15:55:16 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-09 15:55:16 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-09 15:55:17 [main] INFO  SauceDemo.SauceDemo - Test Started
+2026-06-09 15:55:19 [main] INFO  SauceDemo.SauceDemo - Opening URL
+2026-06-09 15:55:20 [main] INFO  SauceDemo.SauceDemo - Credentials Entered...
+2026-06-09 15:55:20 [main] INFO  SauceDemo.SauceDemo - Login Successfully
+2026-06-09 15:55:22 [main] INFO  SauceDemo.SauceDemo - Adding items in Add To Cart by using Add to cart button
+2026-06-09 15:55:22 [main] INFO  SauceDemo.SauceDemo - Clicking Shopping Cart button and entering the Shopping cart section
+2026-06-09 15:55:23 [main] INFO  SauceDemo.SauceDemo - Clicking Checkout button
+2026-06-09 15:55:24 [main] INFO  SauceDemo.SauceDemo - Checking for Checkout Page with using Credentials
+2026-06-09 15:55:25 [main] INFO  SauceDemo.SauceDemo - Side navbar clicked...
+2026-06-09 15:55:27 [main] INFO  SauceDemo.SauceDemo - Logout Button Clicked
+2026-06-09 15:55:31 [main] INFO  SauceDemo.SauceDemo - Browser closed
+2026-06-09 15:55:32 [main] INFO  SauceDemo.SauceDemo - Report flushed
+2026-06-17 10:12:09 [main] INFO  SauceDemo.SauceDemo - Extent Report initialized
+2026-06-17 10:12:28 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-17 10:12:28 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-17 10:12:28 [main] INFO  SauceDemo.SauceDemo - Test Started
+2026-06-17 10:12:30 [main] INFO  SauceDemo.SauceDemo - Opening URL
+2026-06-17 10:12:30 [main] INFO  SauceDemo.SauceDemo - Credentials Entered...
+2026-06-17 10:12:30 [main] INFO  SauceDemo.SauceDemo - Login Successfully
+2026-06-17 10:12:41 [main] ERROR SauceDemo.SauceDemo - Test Failed
+2026-06-17 10:12:44 [main] INFO  SauceDemo.SauceDemo - Browser closed
+2026-06-17 10:12:44 [main] INFO  SauceDemo.SauceDemo - Report flushed
+2026-06-17 10:36:49 [main] INFO  SauceDemo.SauceDemo - Extent Report initialized
+2026-06-17 10:36:52 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-17 10:36:52 [main] INFO  SauceDemo.SauceDemo - Browser launched: edge
+2026-06-17 10:36:52 [main] INFO  SauceDemo.SauceDemo - Test Started
+2026-06-17 10:36:52 [main] INFO  SauceDemo.SauceDemo - Opening URL
+2026-06-17 10:36:52 [main] INFO  SauceDemo.SauceDemo - Credentials Entered...
+2026-06-17 10:36:53 [main] INFO  SauceDemo.SauceDemo - Login Successfully
+2026-06-17 10:37:03 [main] ERROR SauceDemo.SauceDemo - Test Failed
+2026-06-17 10:37:06 [main] INFO  SauceDemo.SauceDemo - Browser closed
+2026-06-17 10:37:06 [main] INFO  SauceDemo.SauceDemo - Report flushed

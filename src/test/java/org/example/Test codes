@@ -1,0 +1,12 @@
+//            WebElement radio = driver.findElement(By.xpath("//*[@id=\"radio-btn-example\"]/fieldset/label[1]/input"));
+//            radio.click();
+//            System.out.println("Radio Button 1 Clicked...");
+//            Thread.sleep(2000);
+//            WebElement radio2 = driver.findElement(By.xpath("//*[@id=\"radio-btn-example\"]/fieldset/label[2]/input"));
+//            radio2.click();
+//            System.out.println("Radio Button 2 Clicked...");
+//            Thread.sleep(2000);
+//            WebElement radio3 = driver.findElement(By.xpath("//*[@id=\"radio-btn-example\"]/fieldset/label[3]/input"));
+//            radio3.click();
+//            System.out.println("Radio Button 3 Clicked...");
+//            Thread.sleep(2000);

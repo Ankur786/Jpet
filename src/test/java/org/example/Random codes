@@ -1,0 +1,150 @@
+package selenium;
+
+import java.util.List;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebElement;
+
+import util.BaseClass;
+
+public class TableDemo extends BaseClass{
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		invokeBrowser("firefox");
+		driver.get("https://demo.guru99.com/test/web-table-element.php");
+
+		//Total no of columns and rows
+		List<WebElement> columns = driver.findElements(By.xpath("//table[@class='dataTable']/thead/tr/th"));
+		int size = columns.size();
+		System.out.println("No of columns: "+size);
+
+		//find the total no rows
+		List<WebElement> rows = driver.findElements(By.xpath("//table[@class='dataTable']/tbody/tr"));
+		int totalrows = rows.size();
+		System.out.println("Total no of rows: "+totalrows);
+
+
+		//do nested loop using x & y to loop through all the records in a table
+		for()
+		{
+
+			for() {
+
+			} }
+
+
+		//to find the particular cell value
+
+	}
+
+}
+
+
+package selenium;
+
+import java.util.List;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebElement;
+
+import util.BaseClass;
+
+public class TableDemo extends BaseClass{
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		invokeBrowser("firefox");
+		driver.get("https://demo.guru99.com/test/web-table-element.php");
+
+		//Total no of columns and rows
+		List<WebElement> columns = driver.findElements(By.xpath("//table[@class='dataTable']/thead/tr/th"));
+		int size = columns.size();
+		System.out.println("No of columns: "+size);
+
+		//find the total no rows
+		List<WebElement> rows = driver.findElements(By.xpath("//table[@class='dataTable']/tbody/tr"));
+		int totalrows = rows.size();
+		System.out.println("Total no of rows: "+totalrows);
+
+
+		//Printing the headers
+		for(int i=0;i<columns.size();i++)
+		{
+			System.out.println(columns.get(i).getText());
+		}
+
+		//To print the actual rows
+		for(int i=0;i<rows.size();i++)
+		{
+			System.out.println(rows.get(i).getText());
+		}
+
+		//to find the particular cell value
+		String value = driver.findElement(By.xpath("//table[@class='dataTable']/tbody/tr[4]/td[4]")).getText();
+		System.out.println(value);
+	}
+
+}
+
+
+Similar to above try to print the values of the web table from the below link  https://rahulshettyacademy.com/AutomationPractice/
+
+package selenium;
+
+import java.time.Duration;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.interactions.Actions;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.WebDriverWait;
+
+public class MouseHover {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		WebDriver driver = new ChromeDriver();
+
+        driver.get("https://demoqa.com/tool-tips");
+        driver.manage().window().maximize();
+
+     // Explicit wait
+        WebDriverWait wait =
+                new WebDriverWait(driver, Duration.ofSeconds(10));
+
+        // Locate button
+        WebElement button =
+                driver.findElement(By.id("toolTipButton"));
+
+        // Mouse hover
+        Actions act = new Actions(driver);
+
+        act.moveToElement(button).perform();
+
+     // Wait until tooltip visible
+        WebElement tooltip = wait.until(
+                ExpectedConditions.visibilityOfElementLocated(
+                        By.xpath("//div[@class='tooltip-inner']")
+                ));
+
+        // Get tooltip text
+        String tooltipText = tooltip.getText();
+
+        System.out.println("Tooltip Text: " + tooltipText);
+
+        // Validation
+        if(tooltipText.equals("You hovered over the Button")) {
+
+            System.out.println("Tooltip Verified");
+
+        } else {
+
+            System.out.println("Tooltip Verification Failed");
+        }
+	}
+
+}
